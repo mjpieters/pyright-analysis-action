@@ -31,7 +31,7 @@ RUN apt-get update -y \
         libfontconfig1=${LIBFONTCONFIG1_VERSION} \
         libuuid1=${LIBUUID1_VERSION} \
     && apt-get clean && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
-COPY --from=docker.io/chromedp/headless-shell:stable@sha256:fe9b51771f64909f53ecc9386f2b459ffc671a829f780d8d55ae2b898ab2291f \
+COPY --from=docker.io/chromedp/headless-shell:stable@sha256:d37e2e4618c3c2616e71c17a22df2689c5c22ce526972fb759b60d009251832b \
     /headless-shell/ \
     /headless-shell/
 
